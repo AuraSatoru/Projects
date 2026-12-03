@@ -1,0 +1,23 @@
+body {
+    margin:0;
+    font-family: "Baloo Tamma 2", sans-serif;
+    background: #fff;
+}
+.navigation {
+    background:#302e2e;
+    border-top: 2px solid #ffeab8;
+    padding: 12px 40px;
+}
+.brand-logo {
+    height: 26px;
+    width: auto;
+}
+.navigation-link {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+}
+.navigation-link:hover {
+    color: #f2a900;
+}
