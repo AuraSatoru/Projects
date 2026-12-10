@@ -1,5 +1,5 @@
 #social-media {
-    background-color: rgb(115, 255, 105);
+    background-color: rgb(129, 255, 120);
 }
 .m-heading {
     font-weight: 700;
@@ -25,4 +25,8 @@
 }
 .media_link.bg-warning{
     border: 2px solid rgb(255, 207, 119);
+}
+.media_link:hover{
+    border: 2px solid rgb(255, 217, 0);
+    background-color: rgb(255, 217, 0);
 }
