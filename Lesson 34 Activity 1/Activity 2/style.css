@@ -1,0 +1,72 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: rgb(255, 255, 255);
+}
+#result {
+    border: 2px solid black;
+    border-radius: 25px;
+}
+#container {
+    width:1000px;
+    height:550px;
+    background-image: linear-gradient(to bottom, #e1ffe9, #85ff95);
+    padding-left: 640px;
+}
+#calculator {
+    width: 320px;
+    height: 520px;
+    background-color:rgb(172, 222, 255);
+    margin:auto 0;
+    top: 20px;
+    position: relative;
+    border-radius: 5px;
+    box-shadow:#434343
+}
+#result {
+    height: 120px
+}
+#keyboard {
+    height: 400px;
+}
+.operator{
+    border-radius: 50%;
+    scale: 1.2;
+    margin:15px;
+    float:left;
+    border-radius: 50%;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+.number {
+    border-radius: 5px;
+    scale: 1.2;
+    tab-size: 50px;
+    margin: 15px;
+    float: left;
+    border-radius: 50%;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+.empty {
+    border-radius: 5px;
+    scale: 1.2;
+    size: 50px;
+    margin: 15px;
+    float: left;
+    border-radius: 50%;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+.number, .operator{
+    cursor: pointer;
+}
+.number.active, .operator.active {
+    font-size: 13px
+}
+.operator.focus,.number.focus,.empty.focus{
+    outline: 0;
+}
